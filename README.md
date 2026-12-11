@@ -63,10 +63,10 @@ pi-cl-reload/
         └── runner.ts     # script generation, quicklisp probing, run + parse
 ```
 
-Companion packages: [pi-cl-parens](../pi-cl-parens) (paren balance),
-[pi-cl-package-lint](../pi-cl-package-lint) (portability rules),
-[pi-cl-repl](../pi-cl-repl) (persistent session),
-[pi-cl-test-matrix](../pi-cl-test-matrix) (multi-implementation tests).
+Companion packages: [pi-cl-parens](https://github.com/blindglobe/pi-cl-parens) (paren balance),
+[pi-cl-package-lint](https://github.com/blindglobe/pi-cl-package-lint) (portability rules),
+[pi-cl-repl](https://github.com/blindglobe/pi-cl-repl) (persistent session),
+[pi-cl-test-matrix](https://github.com/blindglobe/pi-cl-test-matrix) (multi-implementation tests).
 
 ## License
 
