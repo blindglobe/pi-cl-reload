@@ -65,6 +65,7 @@ pi-cl-reload/
 
 Companion packages: [pi-cl-parens](../pi-cl-parens) (paren balance),
 [pi-cl-package-lint](../pi-cl-package-lint) (portability rules),
+[pi-cl-repl](../pi-cl-repl) (persistent session),
 [pi-cl-test-matrix](../pi-cl-test-matrix) (multi-implementation tests).
 
 ## License
